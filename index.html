@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Music Player</title>
+    <!-- Linking the separate CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="player-card">
+        <div class="album-art">
+            <div class="vinyl-record"></div>
+        </div>
+
+        <div class="song-details">
+            <h1 class="song-title">Breath</h1>
+            <p class="artist-name">Unknown</p>
+        </div>
+
+        <div class="audio-wrapper">
+            <!-- The 'controls' attribute is essential for functionality without JS -->
+            <audio controls>
+                <source src="https://audio.com/kamil-chbeir/audio/breathe-yeat" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </div>
+        
+        <div class="footer-note">CSS Only Player v2025</div>
+    </div>
+
+</body>
+</html>

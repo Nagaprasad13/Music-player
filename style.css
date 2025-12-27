@@ -1,0 +1,91 @@
+/* Modern Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* 2025 Trend: Vibrant mesh gradient background */
+    background: radial-gradient(circle at top left, oklch(70% 0.15 320), transparent),
+                radial-gradient(circle at bottom right, oklch(65% 0.2 260), transparent),
+                oklch(20% 0.02 250);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Glassmorphism Player Card */
+.player-card {
+    width: 350px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 30px;
+    padding: 30px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+/* Album Art & Record Animation */
+.album-art {
+    position: relative;
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 25px;
+}
+
+.vinyl-record {
+    width: 100%;
+    height: 100%;
+    background: url('https://picsum.photos/300/300?music') center/cover;
+    border-radius: 50%;
+    border: 8px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    animation: spin 12s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Typography */
+.song-title {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+    letter-spacing: -0.5px;
+}
+
+.artist-name {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+}
+
+/* Styling the Native Audio Element */
+/* Note: Native audio tags are hard to style, but we can use filters to make them look modern */
+.audio-wrapper audio {
+    width: 100%;
+    height: 45px;
+    filter: invert(100%) hue-rotate(180deg) brightness(1.5); /* Inverts to light/white theme */
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+.audio-wrapper audio:hover {
+    opacity: 1;
+}
+
+.footer-note {
+    margin-top: 20px;
+    font-size: 0.6rem;
+    color: rgba(255, 255, 255, 0.3);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
